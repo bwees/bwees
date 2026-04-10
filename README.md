@@ -12,12 +12,6 @@ Check out my blog! https://bwees.io
 - Summer 2025 intern for [Immich](https://immich.app)/[FUTO](https://github.com/futo-org)
 - *Check out my [full resume](https://bwees.io/resume.pdf)*
 
-### ✅ Quick Facts
-- Editor: VS Code
-- Theme: One Dark Pro
-- Computer: 14" Macbook Pro (M2 Pro, 32GB)
-- Favorite Languages: Swift, TypeScript
-
 ![bwees's GitHub stats](https://stats.bwees.io/?username=bwees&show_icons=true&theme=dark)
 
 📨 Send me an email! `hello (at) bwees.io`
